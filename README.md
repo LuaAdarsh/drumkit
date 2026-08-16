@@ -21,4 +21,4 @@ A simple, interactive drum kit built using **HTML**, **CSS**, and **vanilla Java
 - Handling `keydown` events and mapping keycodes to DOM elements
 - Using the HTML5 `<audio>` element and Web Audio API (`currentTime`, `play()`)
 - Adding/removing CSS classes dynamically for animations (`classList`, `transitionend`)
-- DOM querying techniques (`getElementById`, `querySelector`, `dataset`)
+- DOM querying techniques ( `dataset`)
